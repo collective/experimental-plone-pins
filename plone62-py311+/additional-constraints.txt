@@ -2,6 +2,7 @@ bda-cache==2.0.0
 cloudpickle==3.1.3
 collective-collabora==2.0.0
 collective-fingerpointing==2.0.0
+collective-ftw-upgrade==5.0.0
 collective-geolocationbehavior==2.0.0
 collective-sentry==3.0.0
 collective-taxonomy==4.1.1
@@ -33,8 +34,9 @@ pydantic-core==2.50.5
 pydantic-settings==2.16.3
 pydantic==2.14.4
 pymdown-extensions==13.1.2
+pyphen==0.19.0
 rich-argparse==1.8.0
-sentry-sdk==3.0.1
+sentry-sdk==3.0.2
 sqlalchemy==2.1.9
 types-requests==2.33.0.20261030
 types-setuptools==84.2.0.20261122

@@ -43,6 +43,7 @@ plone-app-robotframework[debug,reload]
 plone-formwidget-hcaptcha
 plone-formwidget-recaptcha
 plone-gallery
+plone-observability
 plone-patternslib
 plone-reload
 products-memcachedmanager
