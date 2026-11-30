@@ -177,7 +177,7 @@ packaging==26.4
 pas-plugins-authomatic==3.1.0
 pas-plugins-headers==2.0.0
 pas-plugins-ldap==1.8.4
-pas-plugins-oidc==2.1.0
+pas-plugins-oidc==2.1.1
 passlib==1.9.5
 paste==3.11.0
 pastedeploy==3.1.0
