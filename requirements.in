@@ -43,6 +43,7 @@ plone-app-robotframework[debug,reload]
 plone-formwidget-hcaptcha
 plone-formwidget-recaptcha
 plone-gallery
+plone-patternslib
 plone-reload
 products-memcachedmanager
 products-pdbdebugmode
@@ -57,3 +58,4 @@ z3c-jbot
 z3c-saconfig
 zc-buildout
 zodb
+zpretty

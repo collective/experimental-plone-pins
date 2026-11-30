@@ -13,6 +13,7 @@ experimental-gracefulblobmissing==3.0.0
 fonttools==4.69.1
 grpcio-tools==1.85.3
 grpcio==1.85.3
+icecream==2.3.0
 jinja2==3.1.6
 node-ext-ldap==2.0.2
 node-ext-ugm==2.1.0
@@ -23,6 +24,7 @@ pas-plugins-authomatic==3.1.0
 pas-plugins-oidc==2.1.0
 passlib==1.9.5
 plone-app-imagecropping==4.0.1
+plone-formwidget-geolocation==4.0.0
 plonex==0.0.1a1
 plumber==3.0.0
 products-membrane==9.0.0
