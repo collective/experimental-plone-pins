@@ -52,7 +52,7 @@ colorama==0.4.6
 cryptography==50.0.2
 cssselect==1.6.0
 cssselect2==0.10.1
-cyclonedx-python-lib==11.13.0
+cyclonedx-python-lib==11.14.0
 datetime==6.0
 decorator==5.3.2
 defusedxml==0.7.1
