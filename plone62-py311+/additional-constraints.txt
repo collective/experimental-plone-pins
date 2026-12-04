@@ -23,7 +23,7 @@ odict==2.0.1
 oic==1.8.0
 pas-plugins-authomatic==3.1.0
 pas-plugins-oidc==2.1.1
-passlib==1.9.5
+passlib==1.9.6
 plone-app-imagecropping==4.0.1
 plone-formwidget-geolocation==4.0.0
 plonex==0.0.1a1
@@ -39,10 +39,11 @@ rich-argparse==1.8.0
 sentry-sdk==3.0.2
 sqlalchemy==2.1.9
 types-requests==2.33.0.20261030
-types-setuptools==84.2.0.20261122
 yafowil-bootstrap==2.0.1
 yafowil-widget-array==2.0.1
 yafowil-widget-dict==2.0.2
 yafowil-yaml==3.0.1
 yafowil==4.2.0
 zope-sqlalchemy==4.2
+
+zope-authentication==6.1
