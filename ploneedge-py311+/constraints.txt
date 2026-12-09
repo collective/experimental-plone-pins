@@ -31,7 +31,7 @@ collective-easyform==5.0.2
 collective-fingerpointing==2.0.0
 collective-ftw-upgrade==5.0.0
 collective-geolocationbehavior==2.0.0
-collective-honeypot==5.0.0
+collective-honeypot==5.0.1
 collective-icecream==1.0.0a1
 collective-impersonate==3.0.0
 collective-lineage==4.0.0
@@ -44,7 +44,7 @@ collective-recipe-supervisor==2.0.0
 collective-regenv==1.0.0
 collective-relationhelpers==1.6
 collective-revisionmanager==1.2.3
-collective-sentry==3.0.0
+collective-sentry==3.0.1
 collective-taxonomy==4.1.1
 collective-workspace==5.0.0
 collective-z3cform-datagridfield==4.0.3
@@ -71,7 +71,7 @@ fancycompleter==0.11.1
 feedparser==6.0.14
 feedparser-sgmllib==2.1.0
 file-read-backwards==3.2.0
-filelock==4.3.2
+filelock==4.4.1
 five-customerize==4.1
 five-intid==3.1.0
 five-localsitemanager==5.1
@@ -83,11 +83,11 @@ grpcio-tools==1.85.3
 h11==0.16.0
 haufe-requestmonitoring==0.6.0
 huey==3.5.4
-icalendar==7.3.2
+icalendar==7.3.3
 icecream==2.3.0
 idna==3.21
 importlib-metadata==10.2.0
-inflection==0.5.1
+inflection==0.6.1
 iw-rejectanonymous==1.2.8
 jinja2==3.1.6
 jsonschema==4.26.0
@@ -113,7 +113,7 @@ node==2.2.0
 node-ext-ldap==2.0.2
 node-ext-ugm==2.1.0
 odict==2.0.1
-oic==1.8.0
+oic==1.8.1
 openpyxl==3.1.5
 orderedmultidict==1.0.2
 outcome==1.3.0.post0
@@ -139,10 +139,10 @@ pip==26.3
 pip-api==0.0.35
 pip-audit==2.10.1
 pip-requirements-parser==32.0.1
-platformdirs==4.14.9
+platformdirs==4.14.10
 plone==6.2.3
 plone-alterego==3.0.0
-plone-api==3.0.4
+plone-api==3.0.5
 plone-app-blocks==8.0.1
 plone-app-caching==5.0.0
 plone-app-content==5.0.1
@@ -153,7 +153,7 @@ plone-app-contenttypes==5.0.1
 plone-app-customerize==3.0.1
 plone-app-debugtoolbar==2.0.0
 plone-app-dexterity==5.0.2
-plone-app-discussion==6.0.1
+plone-app-discussion==6.0.2
 plone-app-drafts==3.0.0
 plone-app-event==6.0.1
 plone-app-i18n==5.0.0
@@ -193,11 +193,11 @@ plone-caching==3.0.0
 plone-classicui==2.0.0
 plone-contentrules==4.0.0
 plone-dexterity==4.0.0
-plone-distribution==4.0.0
+plone-distribution==4.0.1
 plone-event==3.0.1
 plone-exportimport==2.3.0
 plone-folder==5.0.0
-plone-formwidget-geolocation==4.0.0
+plone-formwidget-geolocation==4.0.1
 plone-formwidget-hcaptcha==3.0.0
 plone-formwidget-namedfile==4.0.0
 plone-formwidget-recaptcha==4.0.0
@@ -232,7 +232,7 @@ plone-staticresources==3.0.10
 plone-stringinterp==3.0.0
 plone-subrequest==3.0.0
 plone-supermodel==3.0.0
-plone-testing==10.1.0
+plone-testing==10.1.1
 plone-theme==5.0.0
 plone-tiles==4.0.1
 plone-transformchain==4.0.0
@@ -246,7 +246,7 @@ products-btreefolder2==6.0
 products-cmfcore==3.9
 products-cmfdifftool==5.0.1
 products-cmfdynamicviewfti==8.0.0
-products-cmfeditions==5.0.2
+products-cmfeditions==5.0.3
 products-cmfplacefulworkflow==4.0.0
 products-cmfplone==6.2.3
 products-cmfuid==5.0
@@ -259,7 +259,7 @@ products-isurlinportal==4.0.0
 products-mailhost==6.1
 products-membrane==9.0.0
 products-memcachedmanager==1.2.1
-products-mimetypesregistry==4.0.2
+products-mimetypesregistry==4.0.3
 products-pdbdebugmode==3.0.0
 products-plonekeywordmanager==7.0.0
 products-plonepas==9.0.0
@@ -331,7 +331,7 @@ slowlog==0.9
 sniffio==1.3.1
 sortedcontainers==2.4.0
 soupsieve==4.1.4
-sqlalchemy==2.1.9
+sqlalchemy==2.1.10
 superlance==2.0.0
 supervisor==4.3.0
 tarjan==0.2.4
@@ -342,7 +342,7 @@ tomli-w==1.2.0
 transaction==5.1
 trio==0.35.0
 trio-websocket==0.12.2
-types-pyyaml==6.0.12.20261122
+types-pyyaml==6.0.12.20261206
 types-requests==2.33.0.20261030
 types-setuptools==84.2.0.20261204
 typing-extensions==4.16.0
@@ -350,7 +350,7 @@ typing-inspection==0.4.5
 tzdata==2026.6
 unidecode==1.4.0
 urllib3==2.8.0
-uv==0.13.12
+uv==0.13.13
 waitress==3.0.2
 watchdog==7.1.1
 wcwidth==0.9.6

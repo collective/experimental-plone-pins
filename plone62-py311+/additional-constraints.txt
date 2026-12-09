@@ -4,7 +4,8 @@ collective-collabora==2.0.0
 collective-fingerpointing==2.0.0
 collective-ftw-upgrade==5.0.0
 collective-geolocationbehavior==2.0.0
-collective-sentry==3.0.0
+collective-honeypot==5.0.1
+collective-sentry==3.0.1
 collective-taxonomy==4.1.1
 collective-workspace==5.0.0
 cyclonedx-python-lib==11.14.0
@@ -20,12 +21,12 @@ node-ext-ldap==2.0.2
 node-ext-ugm==2.1.0
 node==2.2.0
 odict==2.0.1
-oic==1.8.0
+oic==1.8.1
 pas-plugins-authomatic==3.1.0
 pas-plugins-oidc==2.1.1
 passlib==1.9.6
 plone-app-imagecropping==4.0.1
-plone-formwidget-geolocation==4.0.0
+plone-formwidget-geolocation==4.0.1
 plonex==0.0.1a1
 plumber==3.0.0
 products-membrane==9.0.0
@@ -37,7 +38,7 @@ pymdown-extensions==13.1.2
 pyphen==0.19.0
 rich-argparse==1.8.0
 sentry-sdk==3.0.2
-sqlalchemy==2.1.9
+sqlalchemy==2.1.10
 types-requests==2.33.0.20261030
 yafowil-bootstrap==2.0.1
 yafowil-widget-array==2.0.1
@@ -45,5 +46,6 @@ yafowil-widget-dict==2.0.2
 yafowil-yaml==3.0.1
 yafowil==4.2.0
 zope-sqlalchemy==4.2
-
 zope-authentication==6.1
+inflection==0.6.1
+zest-releaser==9.10.0
