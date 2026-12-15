@@ -35,7 +35,7 @@ plumber==3.0.0
 products-membrane==9.0.0
 pycryptodomex==3.24.2
 pydantic-core==2.50.5
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
 pydantic==2.14.4
 pymdown-extensions==14.0
 pyphen==0.19.0

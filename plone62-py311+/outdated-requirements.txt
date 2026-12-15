@@ -25,10 +25,8 @@ plonetheme-barceloneta     4.1.2   4.1.3     wheel
 products-cmfeditions       5.0.2   5.0.3     wheel
 products-mimetypesregistry 4.0.2   4.0.3     wheel
 protobuf                   7.35.1  7.37.0    wheel
-pydantic-settings          2.16.3  2.16.4    wheel
 roman                      5.2     5.3.post0 wheel
 tempstorage                6.0     6.1       wheel
-urllib3                    2.8.0   2.8.1     wheel
 zodb                       6.4     6.5       wheel
 zope-app-appsetup          6.0     6.1       wheel
 zope-app-publication       6.0     6.1       wheel

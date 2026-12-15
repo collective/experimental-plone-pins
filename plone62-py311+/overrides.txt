@@ -76,6 +76,7 @@ soupsieve==4.1.5
 sphinxcontrib-jsmath==2.0.0
 types-pyyaml==6.0.12.20261206
 types-setuptools==84.2.0.20261204
+urllib3==2.8.1
 watchdog==7.1.1
 wcwidth==0.9.6
 z3c-caching==4.1
