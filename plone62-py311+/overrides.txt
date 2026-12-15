@@ -1,5 +1,5 @@
 
-accesscontrol==7.8
+accesscontrol==7.9
 acquisition==6.4
 anyio==4.16.0
 argcomplete==3.9.1
@@ -44,17 +44,10 @@ persistent==6.9
 pip==26.3.1
 platformdirs==4.15.1
 plone-api==3.0.5
-plone-app-discussion==6.0.2
 plone-app-mosaic==4.2.2
-plone-app-querystring==3.1.2
-plone-app-robotframework==3.0.1
 plone-autoinclude==3.0.1
 plone-distribution==4.0.1
-plone-protect==6.0.1
-plone-releaser==3.1.3
-plone-restapi==10.3.0
 plone-testing==10.1.1
-plone-tiles==4.0.1
 plone-versioncheck==2.0.2
 products-cmfcore==3.9
 products-pluggableauthservice==4.4
