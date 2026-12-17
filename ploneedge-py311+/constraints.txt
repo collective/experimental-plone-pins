@@ -45,7 +45,7 @@ collective-regenv==1.0.0
 collective-relationhelpers==1.6
 collective-revisionmanager==1.2.3
 collective-sentry==3.0.1
-collective-taxonomy==4.1.1
+collective-taxonomy==4.2.0
 collective-workspace==5.0.0
 collective-z3cform-datagridfield==4.0.3
 colorama==0.4.6
@@ -98,7 +98,7 @@ lxml==6.2.1
 lxml-html-clean==0.4.7
 mako==1.4.3
 markdown==3.11.4
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
 markupsafe==3.0.4
 mdurl==0.1.2
 mdx-linkify==2.1
@@ -342,7 +342,7 @@ tomli-w==1.2.0
 transaction==5.1
 trio==0.35.0
 trio-websocket==0.12.2
-types-pyyaml==6.0.12.20261215
+types-pyyaml==6.0.12.20261216
 types-requests==2.33.0.20261030
 types-setuptools==84.2.0.20261204
 typing-extensions==4.16.0
@@ -350,7 +350,7 @@ typing-inspection==0.4.5
 tzdata==2026.6
 unidecode==1.4.0
 urllib3==2.8.1
-uv==0.13.16
+uv==0.13.17
 waitress==3.0.2
 watchdog==7.1.1
 wcwidth==0.9.6
@@ -402,7 +402,7 @@ zope-browserpage==6.1
 zope-browserresource==6.1
 zope-cachedescriptors==6.1
 zope-component==7.1
-zope-componentvocabulary==4.0
+zope-componentvocabulary==4.1
 zope-configuration==7.1
 zope-container==7.4
 zope-contentprovider==7.1
@@ -431,7 +431,7 @@ zope-processlifetime==4.1
 zope-proxy==7.4
 zope-ptresource==6.1
 zope-publisher==8.1
-zope-ramcache==4.0
+zope-ramcache==4.1
 zope-schema==8.2
 zope-security==8.5
 zope-sendmail==7.3
@@ -440,7 +440,7 @@ zope-session==6.0
 zope-site==6.0
 zope-size==6.1
 zope-sqlalchemy==4.2
-zope-structuredtext==6.0
+zope-structuredtext==6.1
 zope-tal==6.1
 zope-tales==7.1
 zope-testbrowser==8.1

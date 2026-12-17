@@ -6,7 +6,7 @@ collective-ftw-upgrade==5.0.0
 collective-geolocationbehavior==2.0.0
 collective-honeypot==5.0.1
 collective-sentry==3.0.1
-collective-taxonomy==4.1.1
+collective-taxonomy==4.2.0
 collective-workspace==5.0.0
 cyclonedx-python-lib==11.14.0
 doit==0.36.0
