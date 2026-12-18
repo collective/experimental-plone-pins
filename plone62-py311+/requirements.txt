@@ -94,7 +94,7 @@ fancycompleter==0.11.1
 feedparser==6.0.14
 feedparser-sgmllib==2.1.0
 file-read-backwards==3.2.0
-filelock==4.6.1
+filelock==4.6.2
 five-customerize==4.1
 five-intid==3.1.0
 five-localsitemanager==5.1
@@ -141,7 +141,7 @@ legacy-cgi==2.6.4
 license-expression==30.4.4
 lockfile==0.12.2
 lxml==6.2.1
-lxml-html-clean==0.4.7
+lxml-html-clean==0.4.8
 mako==1.4.3
 manuel==1.13.0
 markdown==3.11.4
@@ -195,7 +195,7 @@ pip==26.3.1
 pip-api==0.0.35
 pip-audit==2.10.1
 pip-requirements-parser==32.0.1
-platformdirs==4.15.1
+platformdirs==4.16.0
 plone==6.2.4
 plone-alterego==3.0.0
 plone-api==3.0.5
@@ -446,7 +446,7 @@ trio==0.35.0
 trio-websocket==0.12.2
 trove-classifiers==2026.9.21.13
 twine==7.0.0
-types-pyyaml==6.0.12.20261216
+types-pyyaml==6.0.12.20261217
 types-requests==2.33.0.20261030
 types-setuptools==84.2.0.20261204
 types-toml==0.10.8.20260518
@@ -558,7 +558,7 @@ zope-security==8.5
 zope-sendmail==7.3
 zope-sequencesort==6.0
 zope-session==6.0
-zope-site==6.0
+zope-site==6.1
 zope-size==6.1
 zope-sqlalchemy==4.2
 zope-structuredtext==6.1
