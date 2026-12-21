@@ -27,7 +27,7 @@ pas-plugins-oidc==2.1.1
 passlib==1.9.6
 plone-app-imagecropping==4.0.1
 plone-formwidget-geolocation==4.0.1
-plone-observability==2.0.1
+plone-observability==2.1.0
 plonex==0.0.1a1
 plumber==3.0.0
 products-membrane==9.0.0
@@ -35,7 +35,7 @@ pycryptodomex==3.24.2
 pydantic-core==2.50.5
 pydantic-settings==2.16.4
 pydantic==2.14.4
-pymdown-extensions==14.0
+pymdown-extensions==14.0.1
 pyphen==0.19.0
 rich-argparse==1.8.0
 sentry-sdk==3.1.0
