@@ -14,6 +14,7 @@ persistence==5.6
 pip==26.3.1
 platformdirs==4.16.0
 products-cmfcore==3.9
+pygments==2.21.1
 pyparsing==3.3.4
 python-dateutil==4.0.0
 pyyaml==6.0.5
@@ -22,7 +23,7 @@ selenium==4.55.0
 snowballstemmer==3.2.1
 soupsieve==4.1.6
 tempstorage==6.1
-types-pyyaml==6.0.12.20261220
+types-pyyaml==6.0.12.20261223
 urllib3==2.8.1
 z3c-jbot==3.2
 zc-buildout==6.1.1
@@ -57,3 +58,14 @@ zope-tal==6.1
 zope-tales==7.1
 zope-testrunner==8.4
 zope-traversing==6.1
+
+# uv replaces each overridden requirement, so cover both Python ranges.
+# Sphinx 9.0 requires docutils < 0.23.
+docutils==0.22.4 ; python_version < "3.13"
+docutils==0.23.2 ; python_version >= "3.13"
+feedparser-sgmllib==2.1.0 ; python_version < "3.13"
+feedparser-sgmllib==2.2.0 ; python_version >= "3.13"
+networkx==3.6.1 ; python_version < "3.13"
+networkx==3.7 ; python_version >= "3.13"
+sphinx==9.0.4 ; python_version < "3.13"
+sphinx==9.2.0 ; python_version >= "3.13"

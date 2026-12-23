@@ -28,6 +28,7 @@ The pins are generated using the `build-plone-pins.sh` script.
 | Plone | Python | Directory         |
 | ----- | ------ | ----------------- |
 | 6.2   | 3.11   | `plone62-py311+/` |
+| 6.2   | 3.13   | `plone62-py313+/` |
 
 The `+` suffix indicates that these are experimental pins extending the
 official Plone release constraints.
@@ -104,7 +105,7 @@ When a package appears in either report:
 
 1. Check the package's release notes and, for security issues, the relevant vulnerability advisory.
 1. Confirm that the proposed version supports the targeted Plone and Python versions.
-1. Update `overrides.txt` if the package is already constrained by the official Plone constraints. Use `additional-constraints.txt` if it is not.
+1. Both Plone 6.2 builds use the repository-level `plone62-overrides.txt`. For packages pinned by Plone, add a shared pin or use complementary Python version markers covering both interpreters. For other packages, update `plone62-py311+/additional-constraints.txt`.
 1. Regenerate the pins with `make build`.
 1. Review the generated diff
 1. Open a pull request describing the issue, selected versions, test results, and any compatibility considerations.

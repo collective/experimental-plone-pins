@@ -1,0 +1,5 @@
+Name     Version ID              Fix Versions
+-------- ------- --------------- ------------
+docutils 0.22.4  CVE-2026-144963 0.23.1
+docutils 0.22.4  CVE-2026-144966 0.23.1
+pillow   13.0.0  CVE-2026-137940

@@ -36,4 +36,4 @@ repos:
         language: python
         additional_dependencies:
           - packaging
-        files: ^(?:.*/)?(?:requirements|additional_requirements|constraints|versions|overrides)\..*$
+        files: ^(?:.*/)?(?:requirements|additional_requirements|constraints|versions|(plone[0-9]+-)?overrides)\..*$
